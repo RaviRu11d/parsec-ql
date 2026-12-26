@@ -1,0 +1,36 @@
+# Python & tooling caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+
+# Secrets & local machine config (e.g., Gaia@AIP token, local LLM server URL)
+.env
+.env.*
+
+# Transient/large astronomical data & local query caches
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/*.csv
+data/*.parquet
+data/*.fits
+data/*.vot
+
+# Local SLM weights, LoRA adapters, and training logs (Phase 2 & 3)
+models/
+adapters/
+checkpoints/
+*.gguf
+*.safetensors
+*.pt
+*.bin
+wandb/
+
+# OS & editor clutter
+.DS_Store
+.vscode/
