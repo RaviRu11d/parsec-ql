@@ -1,0 +1,1993 @@
+{
+  "gaiadr4.all_source_flags": [
+    {
+      "column_name": "solution_id",
+      "datatype": "long",
+      "unit": null,
+      "description": "Solution Identifier",
+      "indexed": false
+    },
+    {
+      "column_name": "source_id",
+      "datatype": "long",
+      "unit": null,
+      "description": "Source Identifier",
+      "indexed": true
+    },
+    {
+      "column_name": "designation",
+      "datatype": "char",
+      "unit": null,
+      "description": "Unique source designation (unique across all Data Releases)",
+      "indexed": true
+    },
+    {
+      "column_name": "random_index_as",
+      "datatype": "long",
+      "unit": null,
+      "description": "Random index for use when selecting subsets",
+      "indexed": true
+    },
+    {
+      "column_name": "in_gaia_source",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag indicating presence in the main Gaia source catalogue",
+      "indexed": true
+    },
+    {
+      "column_name": "phot_variable_flag",
+      "datatype": "char",
+      "unit": null,
+      "description": "Photometric variability flag",
+      "indexed": true
+    },
+    {
+      "column_name": "phot_variable_score",
+      "datatype": "float",
+      "unit": null,
+      "description": "Photometric variability score between 0 and 1",
+      "indexed": false
+    },
+    {
+      "column_name": "phot_variable_best_class",
+      "datatype": "char",
+      "unit": null,
+      "description": "Photometric best variability class",
+      "indexed": false
+    },
+    {
+      "column_name": "in_qso_candidates",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag indicating presence in the QSO candidates table",
+      "indexed": true
+    },
+    {
+      "column_name": "in_galaxy_candidates",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag indicating presence in the galaxy candidates table",
+      "indexed": true
+    },
+    {
+      "column_name": "lens_num_components",
+      "datatype": "int",
+      "unit": null,
+      "description": "Number of components found in the lens candidates table",
+      "indexed": true
+    },
+    {
+      "column_name": "non_single_star",
+      "datatype": "short",
+      "unit": null,
+      "description": "Flag indicating presence in the various Non-Single Star tables",
+      "indexed": true
+    },
+    {
+      "column_name": "sea_env_flag",
+      "datatype": "short",
+      "unit": null,
+      "description": "Flag indicating the nature of the source environment",
+      "indexed": true
+    },
+    {
+      "column_name": "has_xp",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag indicating the availability of mean BP/RP spectrum",
+      "indexed": true
+    },
+    {
+      "column_name": "has_all_source_rvs_rv",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag indicating the availability of mean RV obtained from RVS",
+      "indexed": false
+    },
+    {
+      "column_name": "has_all_source_rvs_vbroad",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag indicating the availability of mean vbroad obtained from RVS",
+      "indexed": false
+    },
+    {
+      "column_name": "has_rvs",
+      "datatype": "short",
+      "unit": null,
+      "description": "Flag indicating the availability of mean RVS spectrum",
+      "indexed": true
+    },
+    {
+      "column_name": "has_epoch_astrometry",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag indicating the availability of epoch astrometry",
+      "indexed": true
+    },
+    {
+      "column_name": "has_epoch_image",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag indicating the availability of epoch images",
+      "indexed": true
+    },
+    {
+      "column_name": "has_epoch_photometry",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag indicating the availability of epoch photometry",
+      "indexed": true
+    },
+    {
+      "column_name": "has_epoch_rv",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag indicating the availability of epoch radial velocity",
+      "indexed": true
+    },
+    {
+      "column_name": "has_epoch_xp",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag indicating the availability of epoch BP/RP spectrum",
+      "indexed": true
+    },
+    {
+      "column_name": "has_epoch_rvs",
+      "datatype": "short",
+      "unit": null,
+      "description": "Flag indicating the availability of epoch RVS spectrum",
+      "indexed": true
+    },
+    {
+      "column_name": "has_mcmc_gspphot",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag indicating the availability of GSP-Phot MCMC samples",
+      "indexed": true
+    },
+    {
+      "column_name": "in_ap_class",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag for class astrophysical parameters from a Gaia-only processing",
+      "indexed": true
+    },
+    {
+      "column_name": "in_ap_class_ir",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag for class astrophysical parameters from a Gaia+IR processing",
+      "indexed": false
+    },
+    {
+      "column_name": "in_ap_xp",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag indicating the availability of XP astrophysical parameters",
+      "indexed": true
+    },
+    {
+      "column_name": "in_ap_xp_supp",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag for supplementary astrophysical parameters",
+      "indexed": true
+    },
+    {
+      "column_name": "in_ap_rvs",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag indicating the availability of RVS astrophysical parameters",
+      "indexed": true
+    },
+    {
+      "column_name": "in_ap_chem",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag indicating the availability of chemo astrophysical parameters",
+      "indexed": true
+    },
+    {
+      "column_name": "in_ap_emission",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag for emission star astrophysical parameters",
+      "indexed": true
+    },
+    {
+      "column_name": "in_ap_hot",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag for hot star astrophysical parameters",
+      "indexed": true
+    },
+    {
+      "column_name": "in_ap_rvs_epoch",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag for RVS epoch astrophysical parameters",
+      "indexed": true
+    },
+    {
+      "column_name": "in_ap_xp_epoch",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag for XP epoch astrophysical parameters",
+      "indexed": true
+    },
+    {
+      "column_name": "has_residual_image",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag indicating presence of reconstructed 2d image data",
+      "indexed": false
+    }
+  ],
+  "gaiadr4.ap_class": [
+    {
+      "column_name": "solution_id",
+      "datatype": "long",
+      "unit": null,
+      "description": "Solution Identifier",
+      "indexed": false
+    },
+    {
+      "column_name": "source_id",
+      "datatype": "long",
+      "unit": null,
+      "description": "Unique source identifier",
+      "indexed": true
+    },
+    {
+      "column_name": "classprob_dsc_combmod_quasar",
+      "datatype": "float",
+      "unit": null,
+      "description": "Probability from DSC-Combmod of being a quasar using BP/RP spectra, photometry, and astrometry",
+      "indexed": true
+    },
+    {
+      "column_name": "classprob_dsc_combmod_galaxy",
+      "datatype": "float",
+      "unit": null,
+      "description": "Probability from DSC-Combmod of being a galaxy using BP/RP spectra, photometry, and astrometry",
+      "indexed": true
+    },
+    {
+      "column_name": "classprob_dsc_combmod_star",
+      "datatype": "float",
+      "unit": null,
+      "description": "Probability from DSC-Combmod of being a star using BP/RP spectra, photometry, and astrometry",
+      "indexed": true
+    },
+    {
+      "column_name": "classprob_dsc_specmod_quasar",
+      "datatype": "float",
+      "unit": null,
+      "description": "Probability from DSC-Specmod of being a quasar using BP/RP spectra",
+      "indexed": false
+    },
+    {
+      "column_name": "classprob_dsc_specmod_galaxy",
+      "datatype": "float",
+      "unit": null,
+      "description": "Probability from DSC-Specmod of being a galaxy using BP/RP spectra",
+      "indexed": false
+    },
+    {
+      "column_name": "classprob_dsc_specmod_star",
+      "datatype": "float",
+      "unit": null,
+      "description": "Probability from DSC-Specmod of being a star using BP/RP spectra",
+      "indexed": false
+    },
+    {
+      "column_name": "classprob_dsc_allosmod_quasar",
+      "datatype": "float",
+      "unit": null,
+      "description": "Probability from DSC-Allosmod of being a quasar using photometry and astrometry",
+      "indexed": false
+    },
+    {
+      "column_name": "classprob_dsc_allosmod_galaxy",
+      "datatype": "float",
+      "unit": null,
+      "description": "Probability from DSC-Allosmod of being a galaxy  using photometry and astrometry",
+      "indexed": false
+    },
+    {
+      "column_name": "classprob_dsc_allosmod_star",
+      "datatype": "float",
+      "unit": null,
+      "description": "Probability from DSC-Allosmod of being a star  using photometry and astrometry",
+      "indexed": false
+    },
+    {
+      "column_name": "classprob_dsc_combmodalpha_quasar",
+      "datatype": "float",
+      "unit": null,
+      "description": "Probability from DSC-CombmodAlpha of being a quasar using BP/RP spectra, photometry, and astrometry",
+      "indexed": false
+    },
+    {
+      "column_name": "classprob_dsc_combmodalpha_galaxy",
+      "datatype": "float",
+      "unit": null,
+      "description": "Probability from DSC-CombmodAlpha of being a galaxy using BP/RP spectra, photometry, and astrometry",
+      "indexed": false
+    },
+    {
+      "column_name": "classprob_dsc_combmodalpha_star",
+      "datatype": "float",
+      "unit": null,
+      "description": "Probability from DSC-CombmodAlpha of being a star using BP/RP spectra, photometry, and astrometry",
+      "indexed": false
+    },
+    {
+      "column_name": "classprob_dsc_specmodsupp_quasar",
+      "datatype": "float",
+      "unit": null,
+      "description": "Probability from DSC-SpecmodSupp of being a quasar using BP/RP spectra, photometry, and astrometry",
+      "indexed": false
+    },
+    {
+      "column_name": "classprob_dsc_specmodsupp_galaxy",
+      "datatype": "float",
+      "unit": null,
+      "description": "Probability from DSC-SpecmodSupp of being a galaxy using BP/RP spectra, photometry, and astrometry",
+      "indexed": false
+    },
+    {
+      "column_name": "classprob_dsc_specmodsupp_star",
+      "datatype": "float",
+      "unit": null,
+      "description": "Probability from DSC-SpecmodSupp of being a star using BP/RP spectra, photometry, and astrometry",
+      "indexed": false
+    },
+    {
+      "column_name": "classprob_dsc_combmodsupp_quasar",
+      "datatype": "float",
+      "unit": null,
+      "description": "Probability from DSC-CombmodSupp of being a quasar using BP/RP spectra, photometry, and astrometry",
+      "indexed": false
+    },
+    {
+      "column_name": "classprob_dsc_combmodsupp_galaxy",
+      "datatype": "float",
+      "unit": null,
+      "description": "Probability from DSC-CombmodSupp of being a galaxy using BP/RP spectra, photometry, and astrometry",
+      "indexed": false
+    },
+    {
+      "column_name": "classprob_dsc_combmodsupp_star",
+      "datatype": "float",
+      "unit": null,
+      "description": "Probability from DSC-CombmodSupp of being a star using BP/RP spectra, photometry, and astrometry",
+      "indexed": false
+    },
+    {
+      "column_name": "classlabel_dsc_joint",
+      "datatype": "char",
+      "unit": null,
+      "description": "Class label from DSC based on the probabilities of both the Specmod and Allosmod classifiers",
+      "indexed": true
+    },
+    {
+      "column_name": "flags_dsc",
+      "datatype": "char",
+      "unit": null,
+      "description": "Flags indicating the processing status and scientific quality from DSC",
+      "indexed": false
+    },
+    {
+      "column_name": "classlabel_oa",
+      "datatype": "char",
+      "unit": null,
+      "description": "Class assigned by OA in the neuron that represents the source",
+      "indexed": false
+    },
+    {
+      "column_name": "neuron_oa_id",
+      "datatype": "long",
+      "unit": null,
+      "description": "Identifier of the OA SOM map neuron that represents the source",
+      "indexed": true
+    },
+    {
+      "column_name": "neuron_oa_dist",
+      "datatype": "float",
+      "unit": null,
+      "description": "Distance between the source XP spectra and the OA neuron XP prototype that represents the source",
+      "indexed": false
+    },
+    {
+      "column_name": "neuron_oa_dist_percentile_rank",
+      "datatype": "int",
+      "unit": null,
+      "description": "Percentile rank according to the distance distribution of the OA neuron that represents the source",
+      "indexed": false
+    },
+    {
+      "column_name": "flags_oa",
+      "datatype": "char",
+      "unit": null,
+      "description": "Flags indicating the processing status and scientific quality from OA",
+      "indexed": false
+    },
+    {
+      "column_name": "classlabel_uca",
+      "datatype": "char",
+      "unit": null,
+      "description": "Class assigned by UCA in the neuron that represents the source",
+      "indexed": false
+    },
+    {
+      "column_name": "som_uca_id",
+      "datatype": "long",
+      "unit": null,
+      "description": "Identifier of the UCA SOM map where the source belongs to",
+      "indexed": false
+    },
+    {
+      "column_name": "neuron_uca_id",
+      "datatype": "long",
+      "unit": null,
+      "description": "Identifier of the UCA SOM map neuron that represents the source",
+      "indexed": true
+    },
+    {
+      "column_name": "neuron_uca_dist",
+      "datatype": "float",
+      "unit": null,
+      "description": "Distance between the source XP spectra and the UCA neuron XP prototype that represents the source",
+      "indexed": false
+    },
+    {
+      "column_name": "flags_uca",
+      "datatype": "char",
+      "unit": null,
+      "description": "Flags indicating the processing status from  UCA",
+      "indexed": false
+    }
+  ],
+  "gaiadr4.gaia_source": [
+    {
+      "column_name": "solution_id",
+      "datatype": "long",
+      "unit": null,
+      "description": "Solution Identifier",
+      "indexed": false
+    },
+    {
+      "column_name": "designation",
+      "datatype": "char",
+      "unit": null,
+      "description": "Unique source designation (unique across all Data Releases)",
+      "indexed": true
+    },
+    {
+      "column_name": "source_id",
+      "datatype": "long",
+      "unit": null,
+      "description": "Unique source identifier (unique within a particular Data Release)",
+      "indexed": true
+    },
+    {
+      "column_name": "winning_source_id_astro",
+      "datatype": "long",
+      "unit": null,
+      "description": "Identifier of the source that provided the astrometry",
+      "indexed": true
+    },
+    {
+      "column_name": "winning_source_id_phot",
+      "datatype": "long",
+      "unit": null,
+      "description": "Identifier of the source that provided the G-band photometry",
+      "indexed": true
+    },
+    {
+      "column_name": "random_index",
+      "datatype": "long",
+      "unit": null,
+      "description": "Random index for use when selecting subsets",
+      "indexed": true
+    },
+    {
+      "column_name": "astrometry_origin",
+      "datatype": "char",
+      "unit": null,
+      "description": "Flag indicating which module provided the astrometry for this source",
+      "indexed": true
+    },
+    {
+      "column_name": "unreliable_astrometry",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Unreliable AGIS astrometry",
+      "indexed": false
+    },
+    {
+      "column_name": "unreliable_g_photometry",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Unreliable G-band mean flux",
+      "indexed": false
+    },
+    {
+      "column_name": "ref_epoch",
+      "datatype": "double",
+      "unit": "yr",
+      "description": "Reference epoch",
+      "indexed": false
+    },
+    {
+      "column_name": "ra",
+      "datatype": "double",
+      "unit": "deg",
+      "description": "Right ascension",
+      "indexed": true
+    },
+    {
+      "column_name": "ra_error",
+      "datatype": "float",
+      "unit": "mas",
+      "description": "Standard error of right ascension",
+      "indexed": false
+    },
+    {
+      "column_name": "dec",
+      "datatype": "double",
+      "unit": "deg",
+      "description": "Declination",
+      "indexed": true
+    },
+    {
+      "column_name": "dec_error",
+      "datatype": "float",
+      "unit": "mas",
+      "description": "Standard error of declination",
+      "indexed": false
+    },
+    {
+      "column_name": "parallax",
+      "datatype": "double",
+      "unit": "mas",
+      "description": "Parallax",
+      "indexed": true
+    },
+    {
+      "column_name": "parallax_error",
+      "datatype": "float",
+      "unit": "mas",
+      "description": "Standard error of parallax",
+      "indexed": true
+    },
+    {
+      "column_name": "parallax_over_error",
+      "datatype": "float",
+      "unit": null,
+      "description": "Parallax divided by its standard error",
+      "indexed": true
+    },
+    {
+      "column_name": "pm",
+      "datatype": "float",
+      "unit": "mas.yr**-1",
+      "description": "Total proper motion",
+      "indexed": true
+    },
+    {
+      "column_name": "pmra",
+      "datatype": "double",
+      "unit": "mas.yr**-1",
+      "description": "Proper motion in right ascension direction",
+      "indexed": true
+    },
+    {
+      "column_name": "pmra_error",
+      "datatype": "float",
+      "unit": "mas.yr**-1",
+      "description": "Standard error of proper motion in right ascension direction",
+      "indexed": false
+    },
+    {
+      "column_name": "pmdec",
+      "datatype": "double",
+      "unit": "mas.yr**-1",
+      "description": "Proper motion in declination direction",
+      "indexed": true
+    },
+    {
+      "column_name": "pmdec_error",
+      "datatype": "float",
+      "unit": "mas.yr**-1",
+      "description": "Standard error of proper motion in declination direction",
+      "indexed": false
+    },
+    {
+      "column_name": "pseudocolour",
+      "datatype": "float",
+      "unit": "um**-1",
+      "description": "Astrometrically estimated pseudocolour of the source",
+      "indexed": true
+    },
+    {
+      "column_name": "pseudocolour_error",
+      "datatype": "float",
+      "unit": "um**-1",
+      "description": "Standard error of the pseudocolour of the source",
+      "indexed": false
+    },
+    {
+      "column_name": "astrometric_params",
+      "datatype": "short",
+      "unit": null,
+      "description": "Bitwise code describing which astrometric parameters are provided",
+      "indexed": true
+    },
+    {
+      "column_name": "tentative_parallax_bias",
+      "datatype": "double",
+      "unit": "mas",
+      "description": "Parallax bias correction",
+      "indexed": false
+    },
+    {
+      "column_name": "blended",
+      "datatype": "short",
+      "unit": null,
+      "description": "Source update flag indicating use of blended transits",
+      "indexed": true
+    },
+    {
+      "column_name": "ra_dec_corr",
+      "datatype": "float",
+      "unit": null,
+      "description": "Correlation between right ascension and declination",
+      "indexed": false
+    },
+    {
+      "column_name": "ra_parallax_corr",
+      "datatype": "float",
+      "unit": null,
+      "description": "Correlation between right ascension and parallax",
+      "indexed": false
+    },
+    {
+      "column_name": "ra_pmra_corr",
+      "datatype": "float",
+      "unit": null,
+      "description": "Correlation between RA and proper motion in RA",
+      "indexed": false
+    },
+    {
+      "column_name": "ra_pmdec_corr",
+      "datatype": "float",
+      "unit": null,
+      "description": "Correlation between right ascension and proper motion in declination",
+      "indexed": false
+    },
+    {
+      "column_name": "dec_parallax_corr",
+      "datatype": "float",
+      "unit": null,
+      "description": "Correlation between declination and parallax",
+      "indexed": false
+    },
+    {
+      "column_name": "dec_pmra_corr",
+      "datatype": "float",
+      "unit": null,
+      "description": "Correlation between declination and proper motion in right ascension",
+      "indexed": false
+    },
+    {
+      "column_name": "dec_pmdec_corr",
+      "datatype": "float",
+      "unit": null,
+      "description": "Correlation between declination and proper motion in declination",
+      "indexed": false
+    },
+    {
+      "column_name": "parallax_pmra_corr",
+      "datatype": "float",
+      "unit": null,
+      "description": "Correlation between parallax and proper motion in right ascension",
+      "indexed": false
+    },
+    {
+      "column_name": "parallax_pmdec_corr",
+      "datatype": "float",
+      "unit": null,
+      "description": "Correlation between parallax and proper motion in declination",
+      "indexed": false
+    },
+    {
+      "column_name": "pmra_pmdec_corr",
+      "datatype": "float",
+      "unit": null,
+      "description": "Correlation between proper motion in RA and proper motion in Dec",
+      "indexed": false
+    },
+    {
+      "column_name": "ra_pseudocolour_corr",
+      "datatype": "float",
+      "unit": null,
+      "description": "Correlation between right ascension and pseudocolour",
+      "indexed": false
+    },
+    {
+      "column_name": "dec_pseudocolour_corr",
+      "datatype": "float",
+      "unit": null,
+      "description": "Correlation between declination and pseudocolour",
+      "indexed": false
+    },
+    {
+      "column_name": "parallax_pseudocolour_corr",
+      "datatype": "float",
+      "unit": null,
+      "description": "Correlation between parallax and pseudocolour",
+      "indexed": false
+    },
+    {
+      "column_name": "pmra_pseudocolour_corr",
+      "datatype": "float",
+      "unit": null,
+      "description": "Correlation between proper motion in right asension and pseudocolour",
+      "indexed": false
+    },
+    {
+      "column_name": "pmdec_pseudocolour_corr",
+      "datatype": "float",
+      "unit": null,
+      "description": "Correlation between proper motion in declination and pseudocolour",
+      "indexed": false
+    },
+    {
+      "column_name": "astrometric_n_obs_al",
+      "datatype": "short",
+      "unit": null,
+      "description": "Total number of observations in the along-scan (AL) direction",
+      "indexed": false
+    },
+    {
+      "column_name": "astrometric_n_obs_ac",
+      "datatype": "short",
+      "unit": null,
+      "description": "Total number of observations in the across-scan (AC) direction",
+      "indexed": false
+    },
+    {
+      "column_name": "astrometric_n_good_obs_al",
+      "datatype": "short",
+      "unit": null,
+      "description": "Number of good observations in the along-scan (AL) direction",
+      "indexed": false
+    },
+    {
+      "column_name": "astrometric_gof_al",
+      "datatype": "float",
+      "unit": null,
+      "description": "Goodness of fit statistic of model wrt along-scan observations",
+      "indexed": false
+    },
+    {
+      "column_name": "astrometric_chi2_al",
+      "datatype": "float",
+      "unit": null,
+      "description": "AL chi-square value",
+      "indexed": false
+    },
+    {
+      "column_name": "astrometric_excess_noise",
+      "datatype": "float",
+      "unit": "mas",
+      "description": "Rescaled Excess noise of the source",
+      "indexed": true
+    },
+    {
+      "column_name": "astrometric_primary_flag",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Primary or secondary",
+      "indexed": false
+    },
+    {
+      "column_name": "rv_used_in_astrometry",
+      "datatype": "float",
+      "unit": "km.s**-1",
+      "description": "Assumed radial velocity used in the astrometric solution",
+      "indexed": false
+    },
+    {
+      "column_name": "nu_eff_used_in_astrometry",
+      "datatype": "float",
+      "unit": "um**-1",
+      "description": "Effective wavenumber of the source used in the astrometric solution",
+      "indexed": false
+    },
+    {
+      "column_name": "astrometric_matched_transits",
+      "datatype": "short",
+      "unit": null,
+      "description": "Matched FOV transits used in the AGIS solution",
+      "indexed": true
+    },
+    {
+      "column_name": "visibility_periods_used",
+      "datatype": "short",
+      "unit": null,
+      "description": "Number of visibility periods used in Astrometric solution",
+      "indexed": true
+    },
+    {
+      "column_name": "astrometric_sigma5d_max",
+      "datatype": "float",
+      "unit": "mas",
+      "description": "The longest semi-major axis of the 5-d error ellipsoid",
+      "indexed": false
+    },
+    {
+      "column_name": "ipd_gof_harmonic_amplitude",
+      "datatype": "float",
+      "unit": null,
+      "description": "Amplitude of the IPD GoF versus position angle of scan",
+      "indexed": false
+    },
+    {
+      "column_name": "ipd_gof_harmonic_phase",
+      "datatype": "float",
+      "unit": "deg",
+      "description": "Phase of the IPD GoF versus position angle of scan",
+      "indexed": false
+    },
+    {
+      "column_name": "ipd_frac_multi_peak",
+      "datatype": "short",
+      "unit": null,
+      "description": "Percent of successful-IPD windows with more than one peak",
+      "indexed": true
+    },
+    {
+      "column_name": "ipd_frac_odd_win",
+      "datatype": "short",
+      "unit": null,
+      "description": "Percent of transits with truncated windows or multiple gate",
+      "indexed": true
+    },
+    {
+      "column_name": "ipd_frac_high_gof",
+      "datatype": "short",
+      "unit": null,
+      "description": "Percent of successful-IPD windows with only one peak but high GoF",
+      "indexed": true
+    },
+    {
+      "column_name": "ruwe",
+      "datatype": "float",
+      "unit": null,
+      "description": "Renormalised unit weight error",
+      "indexed": true
+    },
+    {
+      "column_name": "g_photometry_origin",
+      "datatype": "char",
+      "unit": null,
+      "description": "Flag indicating which module provided the G photometry",
+      "indexed": true
+    },
+    {
+      "column_name": "phot_g_n_obs",
+      "datatype": "short",
+      "unit": null,
+      "description": "Number of observations contributing to G photometry",
+      "indexed": true
+    },
+    {
+      "column_name": "phot_g_mean_flux",
+      "datatype": "double",
+      "unit": "'electron'.s**-1",
+      "description": "G-band mean flux",
+      "indexed": false
+    },
+    {
+      "column_name": "phot_g_mean_flux_error",
+      "datatype": "float",
+      "unit": "'electron'.s**-1",
+      "description": "Error on G-band mean flux",
+      "indexed": false
+    },
+    {
+      "column_name": "phot_g_mean_flux_over_error",
+      "datatype": "float",
+      "unit": null,
+      "description": "G-band mean flux divided by its error",
+      "indexed": true
+    },
+    {
+      "column_name": "phot_g_mean_mag",
+      "datatype": "float",
+      "unit": "mag",
+      "description": "G-band mean magnitude",
+      "indexed": true
+    },
+    {
+      "column_name": "colour_origin",
+      "datatype": "char",
+      "unit": null,
+      "description": "Flag indicating which module provided the XP photometry",
+      "indexed": true
+    },
+    {
+      "column_name": "phot_bp_n_obs",
+      "datatype": "short",
+      "unit": null,
+      "description": "Number of observations contributing to BP photometry",
+      "indexed": true
+    },
+    {
+      "column_name": "phot_bp_mean_flux",
+      "datatype": "double",
+      "unit": "'electron'.s**-1",
+      "description": "Integrated BP mean flux",
+      "indexed": false
+    },
+    {
+      "column_name": "phot_bp_mean_flux_error",
+      "datatype": "float",
+      "unit": "'electron'.s**-1",
+      "description": "Error on the integrated BP mean flux",
+      "indexed": false
+    },
+    {
+      "column_name": "phot_bp_mean_flux_over_error",
+      "datatype": "float",
+      "unit": null,
+      "description": "Integrated BP mean flux divided by its error",
+      "indexed": true
+    },
+    {
+      "column_name": "phot_bp_mean_mag",
+      "datatype": "float",
+      "unit": "mag",
+      "description": "Integrated BP mean magnitude",
+      "indexed": true
+    },
+    {
+      "column_name": "phot_rp_n_obs",
+      "datatype": "short",
+      "unit": null,
+      "description": "Number of observations contributing to RP photometry",
+      "indexed": true
+    },
+    {
+      "column_name": "phot_rp_mean_flux",
+      "datatype": "double",
+      "unit": "'electron'.s**-1",
+      "description": "Integrated RP mean flux",
+      "indexed": false
+    },
+    {
+      "column_name": "phot_rp_mean_flux_error",
+      "datatype": "float",
+      "unit": "'electron'.s**-1",
+      "description": "Error on the integrated RP mean flux",
+      "indexed": false
+    },
+    {
+      "column_name": "phot_rp_mean_flux_over_error",
+      "datatype": "float",
+      "unit": null,
+      "description": "Integrated RP mean flux divided by its error",
+      "indexed": true
+    },
+    {
+      "column_name": "phot_rp_mean_mag",
+      "datatype": "float",
+      "unit": "mag",
+      "description": "Integrated RP mean magnitude",
+      "indexed": true
+    },
+    {
+      "column_name": "phot_proc_flag",
+      "datatype": "short",
+      "unit": null,
+      "description": "Source-level processing information for photometry",
+      "indexed": true
+    },
+    {
+      "column_name": "bp_rp",
+      "datatype": "float",
+      "unit": "mag",
+      "description": "BP - RP colour",
+      "indexed": true
+    },
+    {
+      "column_name": "radial_velocity_origin",
+      "datatype": "char",
+      "unit": null,
+      "description": "Flag indicating which module provided the radial velocity",
+      "indexed": true
+    },
+    {
+      "column_name": "radial_velocity",
+      "datatype": "float",
+      "unit": "km.s**-1",
+      "description": "Radial velocity",
+      "indexed": true
+    },
+    {
+      "column_name": "radial_velocity_error",
+      "datatype": "float",
+      "unit": "km.s**-1",
+      "description": "Radial velocity error",
+      "indexed": true
+    },
+    {
+      "column_name": "rv_nb_transits",
+      "datatype": "short",
+      "unit": null,
+      "description": "Number of transits used to compute the radial velocity",
+      "indexed": true
+    },
+    {
+      "column_name": "rv_expected_sig_to_noise",
+      "datatype": "float",
+      "unit": null,
+      "description": "Expected signal to noise in the spectrum used for radial velocity",
+      "indexed": true
+    },
+    {
+      "column_name": "rv_renormalised_gof",
+      "datatype": "float",
+      "unit": null,
+      "description": "Radial velocity renormalised goodness of fit",
+      "indexed": true
+    },
+    {
+      "column_name": "rv_invalid_reason",
+      "datatype": "long",
+      "unit": null,
+      "description": "The reason why the radial velocity is set as invalid",
+      "indexed": false
+    },
+    {
+      "column_name": "rv_single_outlier_probability",
+      "datatype": "float",
+      "unit": null,
+      "description": "Probability for radial velocity to be an outlier",
+      "indexed": false
+    },
+    {
+      "column_name": "has_systemic_rv",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Indicates whether the source has a systemic radial velocity",
+      "indexed": true
+    },
+    {
+      "column_name": "vbroad_origin",
+      "datatype": "char",
+      "unit": null,
+      "description": "Flag indicating which module provided the vbroad for this source",
+      "indexed": true
+    },
+    {
+      "column_name": "vbroad",
+      "datatype": "float",
+      "unit": "km.s**-1",
+      "description": "Spectral line broadening parameter",
+      "indexed": true
+    },
+    {
+      "column_name": "vbroad_error",
+      "datatype": "float",
+      "unit": "km.s**-1",
+      "description": "Uncertainty on the spectral line broadening",
+      "indexed": false
+    },
+    {
+      "column_name": "vbroad_nb_transits",
+      "datatype": "short",
+      "unit": null,
+      "description": "Number of transits used to compute vbroad",
+      "indexed": false
+    },
+    {
+      "column_name": "vbroad_invalid_reason",
+      "datatype": "short",
+      "unit": null,
+      "description": "The reason why vbroad is set as invalid",
+      "indexed": false
+    },
+    {
+      "column_name": "grvs_mag",
+      "datatype": "float",
+      "unit": "mag",
+      "description": "Integrated Grvs magnitude",
+      "indexed": true
+    },
+    {
+      "column_name": "grvs_mag_error",
+      "datatype": "float",
+      "unit": "mag",
+      "description": "Grvs magnitude uncertainty",
+      "indexed": false
+    },
+    {
+      "column_name": "grvs_mag_nb_transits",
+      "datatype": "short",
+      "unit": null,
+      "description": "Number of transits used to compute Grvs",
+      "indexed": false
+    },
+    {
+      "column_name": "grvs_mag_invalid_reason",
+      "datatype": "short",
+      "unit": null,
+      "description": "The reason why Grvs magnitude is set as invalid",
+      "indexed": false
+    },
+    {
+      "column_name": "rvs_spec_sig_to_noise",
+      "datatype": "float",
+      "unit": null,
+      "description": "Signal to noise ratio in the mean RVS spectrum",
+      "indexed": false
+    },
+    {
+      "column_name": "rv_assumed_sb2",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "the star is assumed to be an SB2",
+      "indexed": true
+    },
+    {
+      "column_name": "fraction_double_lined",
+      "datatype": "float",
+      "unit": null,
+      "description": "Ratio of occurrences of multiple components in radial velocity",
+      "indexed": true
+    },
+    {
+      "column_name": "fraction_emission_lines",
+      "datatype": "float",
+      "unit": null,
+      "description": "ratio of occurrences of emission lines",
+      "indexed": true
+    },
+    {
+      "column_name": "external_apparent_grvs",
+      "datatype": "float",
+      "unit": "mag",
+      "description": "Apparent Grvs obtained from non-RVS data",
+      "indexed": true
+    },
+    {
+      "column_name": "external_apparent_grvs_origin",
+      "datatype": "short",
+      "unit": null,
+      "description": "Origin of external apparent Grvs",
+      "indexed": false
+    },
+    {
+      "column_name": "phot_variable_flag",
+      "datatype": "char",
+      "unit": null,
+      "description": "Photometric variability flag",
+      "indexed": false
+    },
+    {
+      "column_name": "phot_variable_score",
+      "datatype": "float",
+      "unit": null,
+      "description": "Photometric variability score between 0 and 1",
+      "indexed": false
+    },
+    {
+      "column_name": "phot_variable_best_class",
+      "datatype": "char",
+      "unit": null,
+      "description": "Photometric best variability class",
+      "indexed": false
+    },
+    {
+      "column_name": "classprob_dsc_combmod_quasar",
+      "datatype": "float",
+      "unit": null,
+      "description": "Probability from DSC-Combmod of being a quasar",
+      "indexed": true
+    },
+    {
+      "column_name": "classprob_dsc_combmod_galaxy",
+      "datatype": "float",
+      "unit": null,
+      "description": "Probability from DSC-Combmod of being a galaxy",
+      "indexed": true
+    },
+    {
+      "column_name": "classprob_dsc_combmod_star",
+      "datatype": "float",
+      "unit": null,
+      "description": "Probability from DSC-Combmod of being a single star",
+      "indexed": true
+    },
+    {
+      "column_name": "distance_gspphot",
+      "datatype": "float",
+      "unit": "pc",
+      "description": "Distance from GSP-Phot Aeneas best library using BP/RP spectra",
+      "indexed": true
+    },
+    {
+      "column_name": "ap_origin",
+      "datatype": "char",
+      "unit": null,
+      "description": "Origin of effective temperature, surface gravity, and metallicity",
+      "indexed": true
+    },
+    {
+      "column_name": "teff",
+      "datatype": "float",
+      "unit": "K",
+      "description": "Stellar effective temperature",
+      "indexed": true
+    },
+    {
+      "column_name": "logg",
+      "datatype": "float",
+      "unit": "log(cm.s**-2)",
+      "description": "Stellar surface gravity",
+      "indexed": true
+    },
+    {
+      "column_name": "mh",
+      "datatype": "float",
+      "unit": "'dex'",
+      "description": "Stellar metallicity",
+      "indexed": true
+    },
+    {
+      "column_name": "extinction_origin",
+      "datatype": "char",
+      "unit": null,
+      "description": "Origin of extinction in G band and reddening",
+      "indexed": true
+    },
+    {
+      "column_name": "ag",
+      "datatype": "float",
+      "unit": "mag",
+      "description": "Extinction in G band",
+      "indexed": true
+    },
+    {
+      "column_name": "ebpminrp",
+      "datatype": "float",
+      "unit": "mag",
+      "description": "Reddening in BP minus RP colour",
+      "indexed": true
+    },
+    {
+      "column_name": "l",
+      "datatype": "double",
+      "unit": "deg",
+      "description": "Galactic longitude",
+      "indexed": true
+    },
+    {
+      "column_name": "b",
+      "datatype": "double",
+      "unit": "deg",
+      "description": "Galactic latitude",
+      "indexed": true
+    },
+    {
+      "column_name": "ecl_lon",
+      "datatype": "double",
+      "unit": "deg",
+      "description": "Ecliptic longitude",
+      "indexed": true
+    },
+    {
+      "column_name": "ecl_lat",
+      "datatype": "double",
+      "unit": "deg",
+      "description": "Ecliptic latitude",
+      "indexed": true
+    },
+    {
+      "column_name": "healpix_id",
+      "datatype": "char",
+      "unit": null,
+      "description": "Level 12 HEALPix identification string",
+      "indexed": true
+    },
+    {
+      "column_name": "healpix29",
+      "datatype": "long",
+      "unit": null,
+      "description": "Level 29 HEALPix index for HATS",
+      "indexed": true
+    }
+  ],
+  "gaiadr4.sso_observation": [
+    {
+      "column_name": "solution_id",
+      "datatype": "long",
+      "unit": null,
+      "description": "Solution Identifier",
+      "indexed": false
+    },
+    {
+      "column_name": "source_id",
+      "datatype": "long",
+      "unit": null,
+      "description": "Source identifier",
+      "indexed": true
+    },
+    {
+      "column_name": "transit_id",
+      "datatype": "long",
+      "unit": null,
+      "description": "Transit Identifier",
+      "indexed": false
+    },
+    {
+      "column_name": "observation_id",
+      "datatype": "long",
+      "unit": null,
+      "description": "Observation Identifier",
+      "indexed": true
+    },
+    {
+      "column_name": "fov",
+      "datatype": "short",
+      "unit": null,
+      "description": "Field of view",
+      "indexed": false
+    },
+    {
+      "column_name": "epoch",
+      "datatype": "double",
+      "unit": "d",
+      "description": "Gaiacentric epoch TCB(Gaia)",
+      "indexed": false
+    },
+    {
+      "column_name": "epoch_error",
+      "datatype": "double",
+      "unit": "d",
+      "description": "Error in Gaiacentric epoch",
+      "indexed": false
+    },
+    {
+      "column_name": "epoch_utc",
+      "datatype": "double",
+      "unit": "d",
+      "description": "Gaiacentric TCB epoch converted to UTC",
+      "indexed": false
+    },
+    {
+      "column_name": "ra",
+      "datatype": "double",
+      "unit": "deg",
+      "description": "Right ascension of the source",
+      "indexed": false
+    },
+    {
+      "column_name": "dec",
+      "datatype": "double",
+      "unit": "deg",
+      "description": "Declination of the source",
+      "indexed": false
+    },
+    {
+      "column_name": "ra_error_systematic",
+      "datatype": "double",
+      "unit": "mas",
+      "description": "Standard error of right ascension, systematic",
+      "indexed": false
+    },
+    {
+      "column_name": "dec_error_systematic",
+      "datatype": "double",
+      "unit": "mas",
+      "description": "Standard error of declination, systematic",
+      "indexed": false
+    },
+    {
+      "column_name": "ra_dec_correlation_systematic",
+      "datatype": "double",
+      "unit": null,
+      "description": "Correlation of ra and dec errors, systematic",
+      "indexed": false
+    },
+    {
+      "column_name": "ra_error_random",
+      "datatype": "double",
+      "unit": "mas",
+      "description": "Standard error of right ascension, random",
+      "indexed": false
+    },
+    {
+      "column_name": "dec_error_random",
+      "datatype": "double",
+      "unit": "mas",
+      "description": "Standard error of declination, random",
+      "indexed": false
+    },
+    {
+      "column_name": "ra_dec_correlation_random",
+      "datatype": "double",
+      "unit": null,
+      "description": "Correlation of ra and dec errors, random",
+      "indexed": false
+    },
+    {
+      "column_name": "g_mag",
+      "datatype": "double",
+      "unit": "mag",
+      "description": "Calibrated G mag",
+      "indexed": false
+    },
+    {
+      "column_name": "g_mag_reduced",
+      "datatype": "double",
+      "unit": "mag",
+      "description": "Magnitudes reduced at unit distance for the transit",
+      "indexed": false
+    },
+    {
+      "column_name": "g_flux",
+      "datatype": "double",
+      "unit": "'electron'.s**-1",
+      "description": "Average calibrated G flux for the transit",
+      "indexed": false
+    },
+    {
+      "column_name": "g_flux_error",
+      "datatype": "double",
+      "unit": "'electron'.s**-1",
+      "description": "Error on the G flux",
+      "indexed": false
+    },
+    {
+      "column_name": "bp_flux",
+      "datatype": "float",
+      "unit": "'electron'.s**-1",
+      "description": "Integrated BP flux value of the transit",
+      "indexed": false
+    },
+    {
+      "column_name": "bp_flux_error",
+      "datatype": "float",
+      "unit": "'electron'.s**-1",
+      "description": "Error on the integrated BP flux",
+      "indexed": false
+    },
+    {
+      "column_name": "rp_flux",
+      "datatype": "float",
+      "unit": "'electron'.s**-1",
+      "description": "Integrated RP flux value of the transit",
+      "indexed": false
+    },
+    {
+      "column_name": "rp_flux_error",
+      "datatype": "float",
+      "unit": "'electron'.s**-1",
+      "description": "Error on the integrated RP flux",
+      "indexed": false
+    },
+    {
+      "column_name": "bp_mag",
+      "datatype": "float",
+      "unit": "mag",
+      "description": "Integrated BP magnitude",
+      "indexed": false
+    },
+    {
+      "column_name": "rp_mag",
+      "datatype": "float",
+      "unit": "mag",
+      "description": "Integrated RP magnitude",
+      "indexed": false
+    },
+    {
+      "column_name": "x_gaia",
+      "datatype": "double",
+      "unit": "AU",
+      "description": "Barycentric x position of Gaia",
+      "indexed": false
+    },
+    {
+      "column_name": "y_gaia",
+      "datatype": "double",
+      "unit": "AU",
+      "description": "Barycentric y position of Gaia",
+      "indexed": false
+    },
+    {
+      "column_name": "z_gaia",
+      "datatype": "double",
+      "unit": "AU",
+      "description": "Barycentric z position of Gaia",
+      "indexed": false
+    },
+    {
+      "column_name": "vx_gaia",
+      "datatype": "double",
+      "unit": "AU.d**-1",
+      "description": "Barycentric x velocity of Gaia",
+      "indexed": false
+    },
+    {
+      "column_name": "vy_gaia",
+      "datatype": "double",
+      "unit": "AU.d**-1",
+      "description": "Barycentric y velocity of Gaia",
+      "indexed": false
+    },
+    {
+      "column_name": "vz_gaia",
+      "datatype": "double",
+      "unit": "AU.d**-1",
+      "description": "Barycentric z velocity of Gaia",
+      "indexed": false
+    },
+    {
+      "column_name": "x_gaia_geocentric",
+      "datatype": "double",
+      "unit": "AU",
+      "description": "Geocentric x position of Gaia",
+      "indexed": false
+    },
+    {
+      "column_name": "y_gaia_geocentric",
+      "datatype": "double",
+      "unit": "AU",
+      "description": "Geocentric y position of Gaia",
+      "indexed": false
+    },
+    {
+      "column_name": "z_gaia_geocentric",
+      "datatype": "double",
+      "unit": "AU",
+      "description": "Geocentric z position of Gaia",
+      "indexed": false
+    },
+    {
+      "column_name": "vx_gaia_geocentric",
+      "datatype": "double",
+      "unit": "AU.d**-1",
+      "description": "Geocentric x velocity of Gaia",
+      "indexed": false
+    },
+    {
+      "column_name": "vy_gaia_geocentric",
+      "datatype": "double",
+      "unit": "AU.d**-1",
+      "description": "Geocentric y velocity of Gaia",
+      "indexed": false
+    },
+    {
+      "column_name": "vz_gaia_geocentric",
+      "datatype": "double",
+      "unit": "AU.d**-1",
+      "description": "Geocentric z velocity of Gaia",
+      "indexed": false
+    },
+    {
+      "column_name": "position_angle_scan",
+      "datatype": "double",
+      "unit": "deg",
+      "description": "Position angle of the scanning direction",
+      "indexed": false
+    },
+    {
+      "column_name": "phase_angle",
+      "datatype": "float",
+      "unit": "deg",
+      "description": "Phase angle",
+      "indexed": false
+    },
+    {
+      "column_name": "astrometric_outcome_ccd",
+      "datatype": "long",
+      "unit": null,
+      "description": "Result of processing the CCDs",
+      "indexed": false
+    },
+    {
+      "column_name": "astrometric_outcome_transit",
+      "datatype": "long",
+      "unit": null,
+      "description": "Result of processing the transit",
+      "indexed": false
+    },
+    {
+      "column_name": "spectrophotometric_outcome_transit",
+      "datatype": "short",
+      "unit": null,
+      "description": "Information on the use of the transit in BP and RP",
+      "indexed": false
+    },
+    {
+      "column_name": "level_of_confidence",
+      "datatype": "short",
+      "unit": null,
+      "description": "Level of confidence of the identification",
+      "indexed": false
+    },
+    {
+      "column_name": "ra_orbit_residual",
+      "datatype": "double",
+      "unit": "mas",
+      "description": "Position residual with respect to orbital fit",
+      "indexed": false
+    },
+    {
+      "column_name": "dec_orbit_residual",
+      "datatype": "double",
+      "unit": "mas",
+      "description": "Position residual with respect to orbital fit",
+      "indexed": false
+    },
+    {
+      "column_name": "al_orbit_residual",
+      "datatype": "double",
+      "unit": "mas",
+      "description": "Position residual with respect to orbital fit",
+      "indexed": false
+    },
+    {
+      "column_name": "ac_orbit_residual",
+      "datatype": "double",
+      "unit": "mas",
+      "description": "Position residual with respect to orbital fit",
+      "indexed": false
+    },
+    {
+      "column_name": "obs_rejected_by_fit",
+      "datatype": "boolean",
+      "unit": null,
+      "description": "Flag that indicates rejection of the observation in orbital fit",
+      "indexed": false
+    },
+    {
+      "column_name": "angular_size",
+      "datatype": "double",
+      "unit": "pixel",
+      "description": "Gaiacentric angular size",
+      "indexed": false
+    },
+    {
+      "column_name": "angular_size_error",
+      "datatype": "double",
+      "unit": "pixel",
+      "description": "Gaiacentric angular size error",
+      "indexed": false
+    },
+    {
+      "column_name": "al_pos_info",
+      "datatype": "int",
+      "unit": null,
+      "description": "Image parameters determination source model in along-scan direction",
+      "indexed": false
+    },
+    {
+      "column_name": "ac_pos_info",
+      "datatype": "int",
+      "unit": null,
+      "description": "Image parameters determination source model in across-scan direction",
+      "indexed": false
+    }
+  ],
+  "gaiadr4.sso_source": [
+    {
+      "column_name": "solution_id",
+      "datatype": "long",
+      "unit": null,
+      "description": "Solution Identifier",
+      "indexed": false
+    },
+    {
+      "column_name": "source_id",
+      "datatype": "long",
+      "unit": null,
+      "description": "Source identifier",
+      "indexed": true
+    },
+    {
+      "column_name": "number_mp",
+      "datatype": "long",
+      "unit": null,
+      "description": "Source number following MPC conventions",
+      "indexed": true
+    },
+    {
+      "column_name": "denomination",
+      "datatype": "char",
+      "unit": null,
+      "description": "Standard MPC denomination",
+      "indexed": false
+    },
+    {
+      "column_name": "type",
+      "datatype": "short",
+      "unit": null,
+      "description": "Object type",
+      "indexed": true
+    },
+    {
+      "column_name": "n_observations",
+      "datatype": "int",
+      "unit": null,
+      "description": "Number of observations",
+      "indexed": false
+    },
+    {
+      "column_name": "epoch_state_vector",
+      "datatype": "double",
+      "unit": "d",
+      "description": "TCB epoch for the state vector",
+      "indexed": false
+    },
+    {
+      "column_name": "orbital_elements_var_covar_matrix",
+      "datatype": "double",
+      "unit": null,
+      "description": "Variance-covariance matrix on elliptical elements at reference Epoch",
+      "indexed": false
+    },
+    {
+      "column_name": "h_state_vector",
+      "datatype": "double",
+      "unit": null,
+      "description": "Heliocentric State Vector at reference Epoch",
+      "indexed": false
+    },
+    {
+      "column_name": "h_state_vector_var_covar_matrix",
+      "datatype": "double",
+      "unit": null,
+      "description": "Covariance matrix of the State Vector",
+      "indexed": false
+    },
+    {
+      "column_name": "arc_length",
+      "datatype": "double",
+      "unit": "d",
+      "description": "Orbital arc length spanned by the observations",
+      "indexed": false
+    },
+    {
+      "column_name": "n_observations_fit",
+      "datatype": "int",
+      "unit": null,
+      "description": "Number of observations used for the orbital fit",
+      "indexed": false
+    },
+    {
+      "column_name": "spin_period",
+      "datatype": "double",
+      "unit": "h",
+      "description": "Rotation period",
+      "indexed": false
+    },
+    {
+      "column_name": "spin_period_error",
+      "datatype": "double",
+      "unit": "h",
+      "description": "Error in rotation period",
+      "indexed": false
+    },
+    {
+      "column_name": "pole_long",
+      "datatype": "double",
+      "unit": "deg",
+      "description": "Pole longitude",
+      "indexed": false
+    },
+    {
+      "column_name": "pole_long_error",
+      "datatype": "double",
+      "unit": "deg",
+      "description": "Error in pole longitude",
+      "indexed": false
+    },
+    {
+      "column_name": "pole_long2",
+      "datatype": "double",
+      "unit": "deg",
+      "description": "Pole Longitude second solution",
+      "indexed": false
+    },
+    {
+      "column_name": "pole_lat",
+      "datatype": "double",
+      "unit": "deg",
+      "description": "Pole latitude",
+      "indexed": false
+    },
+    {
+      "column_name": "pole_lat_error",
+      "datatype": "double",
+      "unit": "deg",
+      "description": "Error in pole latitude",
+      "indexed": false
+    },
+    {
+      "column_name": "pole_lat2",
+      "datatype": "double",
+      "unit": "deg",
+      "description": "Pole Latitude second solution",
+      "indexed": false
+    },
+    {
+      "column_name": "ba_ratio",
+      "datatype": "double",
+      "unit": null,
+      "description": "b/a axial ratio",
+      "indexed": false
+    },
+    {
+      "column_name": "ba_ratio_error",
+      "datatype": "double",
+      "unit": null,
+      "description": "Error in b/a axial ratio",
+      "indexed": false
+    },
+    {
+      "column_name": "ba_ratio2",
+      "datatype": "double",
+      "unit": null,
+      "description": "b/a axial ratio second solution",
+      "indexed": false
+    },
+    {
+      "column_name": "ca_ratio",
+      "datatype": "double",
+      "unit": null,
+      "description": "c/a axial ratio",
+      "indexed": false
+    },
+    {
+      "column_name": "ca_ratio_error",
+      "datatype": "double",
+      "unit": null,
+      "description": "Error in c/a axial ratio",
+      "indexed": false
+    },
+    {
+      "column_name": "ca_ratio2",
+      "datatype": "double",
+      "unit": null,
+      "description": "c/a axial ratio second solution",
+      "indexed": false
+    },
+    {
+      "column_name": "phot_inv_sol_residuals",
+      "datatype": "double",
+      "unit": "mag",
+      "description": "Average residuals of photometry inversion solution",
+      "indexed": false
+    },
+    {
+      "column_name": "mag_phase_slope",
+      "datatype": "double",
+      "unit": "mag.deg**-1",
+      "description": "Slope of mag-phase",
+      "indexed": false
+    },
+    {
+      "column_name": "mag_phase_slope_error",
+      "datatype": "double",
+      "unit": "mag.deg**-1",
+      "description": "Error in slope of mag-phase",
+      "indexed": false
+    },
+    {
+      "column_name": "mag_phase_slope2",
+      "datatype": "double",
+      "unit": "mag.deg**-1",
+      "description": "Slope of mag-phase second solution",
+      "indexed": false
+    },
+    {
+      "column_name": "extrapolated_mag",
+      "datatype": "double",
+      "unit": "mag",
+      "description": "Magnitude extrapolated at phase angle equal to zero",
+      "indexed": false
+    },
+    {
+      "column_name": "extrapolated_mag_error",
+      "datatype": "double",
+      "unit": "mag",
+      "description": "Error on the magnitude extrapolated at phase angle equal to zero",
+      "indexed": false
+    },
+    {
+      "column_name": "ref_epoch_phot",
+      "datatype": "double",
+      "unit": "d",
+      "description": "Epoch of the first accepted transit of the object  selected for the computation of the photometric inversion",
+      "indexed": false
+    },
+    {
+      "column_name": "phi0",
+      "datatype": "double",
+      "unit": null,
+      "description": "Reference rotational phase",
+      "indexed": false
+    },
+    {
+      "column_name": "phi02",
+      "datatype": "double",
+      "unit": null,
+      "description": "Reference rotational phase second solution",
+      "indexed": false
+    },
+    {
+      "column_name": "n_photometry_transits",
+      "datatype": "int",
+      "unit": null,
+      "description": "Number of transits used for the photometric inversion",
+      "indexed": false
+    },
+    {
+      "column_name": "phot_inversion_flags",
+      "datatype": "short",
+      "unit": null,
+      "description": "Flags on the results of the photometric inversion",
+      "indexed": false
+    },
+    {
+      "column_name": "n_spectra",
+      "datatype": "int",
+      "unit": null,
+      "description": "Number of epoch spectra used to compute the average",
+      "indexed": false
+    },
+    {
+      "column_name": "taxonomic_class",
+      "datatype": "short",
+      "unit": null,
+      "description": "Asteroid taxonomic classification",
+      "indexed": false
+    },
+    {
+      "column_name": "taxonomic_class_probabilities",
+      "datatype": "double",
+      "unit": null,
+      "description": "Probability of alternative classifications",
+      "indexed": false
+    }
+  ]
+}

@@ -1,3 +1,5 @@
+### 1. Initial Connection Testing
+
 INFO: Query finished. [astroquery.utils.tap.core]
      source_id              ra                dec                parallax      
                            deg                deg                  mas         
@@ -24,4 +26,13 @@ Server overloaded: synchronous job rejected due to maximum number of synchronous
 used `async` instead of `sync`
 
 =====================================================================================
+
+### 2. Pulling Live Gaia DR4 Schema
+
+1.   raise requests.exceptions.HTTPError(errMsg)
+     requests.exceptions.HTTPError: Error 500:
+
+     HTTP 500 means a server-side timeout when the archive is busy, or an unhandled ADQL syntax error on an async job.
+
+     That's why i'm building the local SQL validator(sqlglot).
 
